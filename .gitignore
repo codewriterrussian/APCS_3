@@ -1,0 +1,6 @@
+notebooks_solution_teacher_only/
+.venv/
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+.env
